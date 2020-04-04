@@ -10,5 +10,9 @@ Welcome to the ventilator wiki!
 
 ## Sensor
 
+Some sensor parts are available at this link.  Pressure supported to sense is in units of psi.
+
+http://stevenengineering.com/Tech_Support/PDFs/31PRSS.pdf
+
 ## ICU Version
 
