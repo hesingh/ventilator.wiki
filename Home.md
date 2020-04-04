@@ -2,6 +2,14 @@ Welcome to the ventilator wiki!
 
 # Notes
 
+## List
+
+A list of Ambu bag ventilators is included at https://github.com/hesingh/ventilator
+
+## Prototype vs. Production
+
+Since MIT, Rice, and another Ambu Bag ventilator use an Arduino board, it makes sense that IITD ventilator prototype also uses Arduino.  For production, a board can be designed to replace the Arduino and motor driver board.
+
 ## Motor
    Using a Andy Mark AM 3656 188:1 gearmotor with encoder. 
    More details at https://e-vent.mit.edu/mechanical/motor-selection/
