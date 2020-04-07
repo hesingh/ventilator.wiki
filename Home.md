@@ -26,5 +26,9 @@ Honeywell device is here:
 
 https://www.vent.me/post/i-farm-honeywell-trustability-pressure-sensors
 
+## Decontaminate sensor gauge
+
+https://www.n95decon.org/
+
 ## ICU Version
 
