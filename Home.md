@@ -22,5 +22,9 @@ Some sensor parts are available at this link.  Pressure supported to sense is in
 
 http://stevenengineering.com/Tech_Support/PDFs/31PRSS.pdf
 
+Honeywell device is here:
+
+https://www.vent.me/post/i-farm-honeywell-trustability-pressure-sensors
+
 ## ICU Version
 
