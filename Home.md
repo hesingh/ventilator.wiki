@@ -19,6 +19,7 @@ Since MIT, Rice, and another Ambu Bag ventilator use an Arduino board, the new v
 ## Sensor
 
 The MIT e-vent Electricals BOM has been releases few days back.  The Honeywell pressure sensor they are using is SSCDRRN100MDAA5.  See https://www.onlinecomponents.com/honeywell/sscdrrn100mdaa5-42881835.html
+
 MIT reports this sensor part is Out of Stock everywhere.
 
 Some sensor parts are available at this link.  Pressure supported to sense is in units of psi.
