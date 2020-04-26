@@ -32,11 +32,15 @@ Differential (to sense negative pressures)
 Range of up to 100 cm H2O. This is a 2x safety factor.
 Accuracy on the order of 0.5 cm H2O
 
+### Other Details
+
 Note pressure sensor parts work with PSI while clinicians works with cm of H20. There are 70.306957829636 cm of H20 in 1 Psi.
 
 A picture of how the merged device (pressure sensor and pipe) looks like is included below. 
 
 https://raw.githubusercontent.com/hesingh/ventilator/master/pres-sensor.bmp
+
+Note, the pressure sensor is inserted in the air flow as close to the patient as possible so that correct pressure is read.  The pressure sensor, if cheap, can be thrown away after use with one Covid 19 patient, or reused with another patient.  If resused, how do we decontaminate the part?  Use a HEPA filter before the sensor?  UV, heat and humidity have been used to decontaminate face masks, but electronics is different.  Check with hospitals. 
 
 Some sensor parts are available at this link.
 
