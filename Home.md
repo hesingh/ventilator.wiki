@@ -47,9 +47,11 @@ Some sensor parts are available at this link.
 http://stevenengineering.com/Tech_Support/PDFs/31PRSS.pdf
 
 
-## Decontaminate sensor gauge
+## Decontaminate Face Masks
 
 https://www.n95decon.org/
+
+I checked with them if their methods could be used to decon electronics.  They said they have no idea and asked to check with hospitals where the electronics is deployed.
 
 ## ICU Version
 
