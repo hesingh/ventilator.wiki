@@ -18,13 +18,26 @@ Since MIT, Rice, and another Ambu Bag ventilator use an Arduino board, the new v
 
 ## Sensor
 
-The MIT e-vent Electricals BOM has been releases few days back.  The Honeywell pressure sensor they are using is SSCDRRN100MDAA5.  See https://www.onlinecomponents.com/honeywell/sscdrrn100mdaa5-42881835.html
+The MIT e-vent Electricals BOM has been released few days back.  The Honeywell pressure sensor they are using is SSCDRRN100MDAA5.  See https://www.onlinecomponents.com/honeywell/sscdrrn100mdaa5-42881835.html
 
 MIT reports this sensor part is Out of Stock everywhere.
+
+MIT has used a digital sensor transducer which is out of stock.  So, the next step is to either find an analog sensor in large supply or develop an analog sensor from discrete semiconductor parts. The specifications of the pressure sensor are:
+
+### Specification
+
+Pressure sensor – Receives a voltage proportional to the pressure in the patient’s lungs. Used to determine max pressure reached during inspiration, and to trigger when the patient is attempting to breathe in during assist mode. Minimum pressure sensor selection:
+
+Differential (to sense negative pressures)
+Range of up to 100 cm H2O. This is a 2x safety factor.
+Accuracy on the order of 0.5 cm H2O
+
+Note pressure sensor parts work with PSI while clinicians works with cm of H20. There are 70.306957829636 cm of H20 in 1 Psi.
 
 Some sensor parts are available at this link.  Pressure supported to sense is in units of psi.
 
 http://stevenengineering.com/Tech_Support/PDFs/31PRSS.pdf
+
 
 ## Decontaminate sensor gauge
 
