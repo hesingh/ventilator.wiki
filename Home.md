@@ -34,7 +34,11 @@ Accuracy on the order of 0.5 cm H2O
 
 Note pressure sensor parts work with PSI while clinicians works with cm of H20. There are 70.306957829636 cm of H20 in 1 Psi.
 
-Some sensor parts are available at this link.  Pressure supported to sense is in units of psi.
+A picture of how the merged device (pressure sensor and pipe) looks like is included below. 
+
+https://raw.githubusercontent.com/hesingh/ventilator/master/pres-sensor.bmp
+
+Some sensor parts are available at this link.
 
 http://stevenengineering.com/Tech_Support/PDFs/31PRSS.pdf
 
